@@ -6,6 +6,9 @@
   <a href="https://github.com/Enableton/ara2-bridge-4-live/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-latest%20release-2EE6C5?style=for-the-badge&logo=github&logoColor=black"></a>
 </p>
 
+
+THIS PROJECT WILL NO LONGER RECEIVE UPDATES, SINCE ABLETON RECENTLY ANNOUNCED NATIVE ARA2 SUPPORT. 
+
 # ARA2 Bridge 4 Live
 
 Use **Melodyne** and **VocAlign** (ARA2 plug-ins) with **Ableton Live**, which has no ARA2 support of its own.
